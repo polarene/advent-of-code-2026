@@ -27,6 +27,9 @@ sourceSets {
 tasks {
     test {
         useJUnitPlatform()
+        testLogging {
+            showStandardStreams = true
+        }
     }
     register("checkInputs") {
         doFirst {
